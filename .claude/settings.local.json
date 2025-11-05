@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(find:*)",
+      "mcp__plugin_edmunds-claude-code_playwright__browser_navigate",
+      "mcp__plugin_edmunds-claude-code_playwright__browser_wait_for",
+      "mcp__plugin_edmunds-claude-code_playwright__browser_click",
+      "mcp__plugin_edmunds-claude-code_playwright__browser_type",
+      "mcp__plugin_edmunds-claude-code_playwright__browser_press_key",
+      "mcp__plugin_edmunds-claude-code_playwright__browser_evaluate",
+      "mcp__plugin_edmunds-claude-code_playwright__browser_take_screenshot",
+      "Bash(npm run dev:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
